@@ -9,8 +9,9 @@
       "state_changed_at": "2026-10-03T07:41:13Z"
     },
     "20000013": {
-      "active": true,
+      "active": false,
       "constellation_id": 20000013,
+      "ended_at": "2026-12-03T12:56:16Z",
       "first_seen_at": "2026-11-26T05:01:03Z",
       "staging_solar_system_id": 30000094,
       "state": "withdrawing",
@@ -398,6 +399,14 @@
       "state": "withdrawing",
       "state_changed_at": "2026-09-19T08:17:40Z"
     },
+    "20000546": {
+      "active": true,
+      "constellation_id": 20000546,
+      "first_seen_at": "2026-12-03T12:56:16Z",
+      "staging_solar_system_id": 30003747,
+      "state": "established",
+      "state_changed_at": "2026-12-03T12:56:16Z"
+    },
     "20000550": {
       "active": false,
       "constellation_id": 20000550,
@@ -568,6 +577,14 @@
       "state": "withdrawing",
       "state_changed_at": "2026-12-01T11:59:28Z"
     },
+    "20000675": {
+      "active": true,
+      "constellation_id": 20000675,
+      "first_seen_at": "2026-12-03T12:56:16Z",
+      "staging_solar_system_id": 30004628,
+      "state": "established",
+      "state_changed_at": "2026-12-03T12:56:16Z"
+    },
     "20000682": {
       "active": false,
       "constellation_id": 20000682,
@@ -684,6 +701,6 @@
       "state_changed_at": "2026-11-24T01:01:07Z"
     }
   },
-  "updated_at": "2026-12-02T10:42:34Z",
+  "updated_at": "2026-12-03T12:56:16Z",
   "version": 1
 }
