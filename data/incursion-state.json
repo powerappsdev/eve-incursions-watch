@@ -367,6 +367,14 @@
       "state": "withdrawing",
       "state_changed_at": "2026-08-28T22:43:46Z"
     },
+    "20000507": {
+      "active": true,
+      "constellation_id": 20000507,
+      "first_seen_at": "2026-12-04T08:15:31Z",
+      "staging_solar_system_id": 30003480,
+      "state": "established",
+      "state_changed_at": "2026-12-04T08:15:31Z"
+    },
     "20000511": {
       "active": false,
       "constellation_id": 20000511,
@@ -701,6 +709,6 @@
       "state_changed_at": "2026-11-24T01:01:07Z"
     }
   },
-  "updated_at": "2026-12-03T12:56:16Z",
+  "updated_at": "2026-12-04T08:15:31Z",
   "version": 1
 }
