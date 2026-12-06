@@ -372,8 +372,8 @@
       "constellation_id": 20000507,
       "first_seen_at": "2026-12-04T08:15:31Z",
       "staging_solar_system_id": 30003480,
-      "state": "established",
-      "state_changed_at": "2026-12-04T08:15:31Z"
+      "state": "mobilizing",
+      "state_changed_at": "2026-12-06T12:31:34Z"
     },
     "20000511": {
       "active": false,
@@ -709,6 +709,6 @@
       "state_changed_at": "2026-11-24T01:01:07Z"
     }
   },
-  "updated_at": "2026-12-05T22:39:37Z",
+  "updated_at": "2026-12-06T12:31:34Z",
   "version": 1
 }
