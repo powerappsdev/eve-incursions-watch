@@ -169,8 +169,8 @@
       "constellation_id": 20000233,
       "first_seen_at": "2026-12-12T10:36:58Z",
       "staging_solar_system_id": 30001584,
-      "state": "established",
-      "state_changed_at": "2026-12-12T10:36:58Z"
+      "state": "mobilizing",
+      "state_changed_at": "2026-12-15T22:09:43Z"
     },
     "20000249": {
       "active": false,
@@ -198,8 +198,9 @@
       "state_changed_at": "2026-09-06T19:33:47Z"
     },
     "20000316": {
-      "active": true,
+      "active": false,
       "constellation_id": 20000316,
+      "ended_at": "2026-12-15T22:09:43Z",
       "first_seen_at": "2026-12-08T22:33:01Z",
       "staging_solar_system_id": 30002152,
       "state": "mobilizing",
@@ -212,6 +213,14 @@
       "first_seen_at": "2026-09-14T10:11:05Z",
       "state": "mobilizing",
       "state_changed_at": "2026-09-16T15:29:57Z"
+    },
+    "20000324": {
+      "active": true,
+      "constellation_id": 20000324,
+      "first_seen_at": "2026-12-15T22:09:43Z",
+      "staging_solar_system_id": 30002207,
+      "state": "established",
+      "state_changed_at": "2026-12-15T22:09:43Z"
     },
     "20000325": {
       "active": false,
@@ -607,6 +616,14 @@
       "state": "mobilizing",
       "state_changed_at": "2026-08-25T11:25:46Z"
     },
+    "20000668": {
+      "active": true,
+      "constellation_id": 20000668,
+      "first_seen_at": "2026-12-15T22:09:43Z",
+      "staging_solar_system_id": 30004583,
+      "state": "established",
+      "state_changed_at": "2026-12-15T22:09:43Z"
+    },
     "20000672": {
       "active": false,
       "constellation_id": 20000672,
@@ -708,8 +725,9 @@
       "state_changed_at": "2026-11-08T23:53:28Z"
     },
     "20000770": {
-      "active": true,
+      "active": false,
       "constellation_id": 20000770,
+      "ended_at": "2026-12-15T22:09:43Z",
       "first_seen_at": "2026-12-13T16:17:17Z",
       "staging_solar_system_id": 30005266,
       "state": "established",
@@ -749,6 +767,6 @@
       "state_changed_at": "2026-11-24T01:01:07Z"
     }
   },
-  "updated_at": "2026-12-15T02:37:24Z",
+  "updated_at": "2026-12-15T22:09:43Z",
   "version": 1
 }
