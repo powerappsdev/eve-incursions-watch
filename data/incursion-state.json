@@ -173,8 +173,9 @@
       "state_changed_at": "2026-11-02T08:10:07Z"
     },
     "20000233": {
-      "active": true,
+      "active": false,
       "constellation_id": 20000233,
+      "ended_at": "2026-12-17T22:53:28Z",
       "first_seen_at": "2026-12-12T10:36:58Z",
       "staging_solar_system_id": 30001584,
       "state": "withdrawing",
@@ -783,6 +784,6 @@
       "state_changed_at": "2026-11-24T01:01:07Z"
     }
   },
-  "updated_at": "2026-12-17T14:28:42Z",
+  "updated_at": "2026-12-17T22:53:28Z",
   "version": 1
 }
