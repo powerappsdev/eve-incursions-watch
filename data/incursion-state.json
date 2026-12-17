@@ -140,6 +140,14 @@
       "state": "established",
       "state_changed_at": "2026-10-22T05:26:50Z"
     },
+    "20000181": {
+      "active": true,
+      "constellation_id": 20000181,
+      "first_seen_at": "2026-12-17T01:07:34Z",
+      "staging_solar_system_id": 30001245,
+      "state": "established",
+      "state_changed_at": "2026-12-17T01:07:34Z"
+    },
     "20000197": {
       "active": false,
       "constellation_id": 20000197,
@@ -775,6 +783,6 @@
       "state_changed_at": "2026-11-24T01:01:07Z"
     }
   },
-  "updated_at": "2026-12-16T19:43:53Z",
+  "updated_at": "2026-12-17T01:07:34Z",
   "version": 1
 }
