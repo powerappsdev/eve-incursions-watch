@@ -18,12 +18,12 @@
       "state_changed_at": "2026-12-02T10:42:34Z"
     },
     "20000017": {
-      "active": false,
+      "active": true,
       "constellation_id": 20000017,
-      "ended_at": "2026-11-11T07:16:40Z",
-      "first_seen_at": "2026-11-06T22:24:35Z",
-      "state": "withdrawing",
-      "state_changed_at": "2026-11-10T04:36:29Z"
+      "first_seen_at": "2026-12-20T08:43:48Z",
+      "staging_solar_system_id": 30000119,
+      "state": "established",
+      "state_changed_at": "2026-12-20T08:43:48Z"
     },
     "20000038": {
       "active": false,
@@ -802,6 +802,6 @@
       "state_changed_at": "2026-11-24T01:01:07Z"
     }
   },
-  "updated_at": "2026-12-19T20:59:38Z",
+  "updated_at": "2026-12-20T08:43:48Z",
   "version": 1
 }
